@@ -36,9 +36,9 @@
 机上で公式ドキュメントを確認すれば潰せます。近いテーマでまとめて調べると効率的です。
 
 ### A-1. ライセンス要件(Entra ID P1/P2)
-- [ ] ch02:33 — 動的グループに必要なライセンス(P1)の要否
-- [ ] ch02:75 — PIM に必要なライセンス(P2)の要否
-- [ ] ch02:231 — 動的グループ(P1)・PIM(P2)のライセンス要件と無料枠での制限
+- [x] ch02:33 — 動的グループに必要なライセンス(P1)の要否 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership )
+- [x] ch02:75 — PIM に必要なライセンス(P2)の要否 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals )
+- [x] ch02:231 — 動的グループ(P1)・PIM(P2)のライセンス要件と無料枠での制限 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership 、 https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals )
 
 ### A-2. 課金体系
 - [ ] ch04:439 — Azure Bastion / 仮想マシン / パブリック IP の課金体系(時間課金の有無)
