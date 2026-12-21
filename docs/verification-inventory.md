@@ -87,13 +87,14 @@
 - [x] ch01:146 — unmanaged テナントの発生条件と admin takeover の手順 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/users/domains-admin-takeover )未検証ドメインのメールでセルフサービス サインアップすると unmanaged ディレクトリに追加される。引き取りは内部/外部の 2 方式(DNS TXT で検証)
 
 ### A-7. 廃止・GA/プレビュー・API バージョン(陳腐化しやすい)
-- [ ] ch01:83 — リージョンペアの最新の位置づけ・非ペアリージョンの扱い
-- [ ] ch01:170 — リージョンペアの提供状況と新規リージョンの冗長方針の最新動向
-- [ ] ch04:114 — 既定の送信アクセス(default outbound access)の廃止時期と推奨移行先
-- [ ] ch06:73 — Microsoft.Network/virtualNetworks の最新の安定 API バージョン(@2023-09-01 の妥当性)
-- [ ] ch06:141 — デプロイスタック(deployment stacks)機能の GA/プレビュー状況と一括削除の可否
-- [ ] ch06:259 — Azure CLI に Bicep が同梱される条件と最小バージョン
-- [ ] ch06:390 — networkSecurityGroups / virtualNetworks の最新安定 API バージョンと securityRules のプロパティ名
+- [x] ch01:83 — リージョンペアの最新の位置づけ・非ペアリージョンの扱い → 本文修正(出典: https://learn.microsoft.com/en-us/azure/reliability/regions-paired ):新しいリージョンでもペアを持つ例(Taiwan North など)があるため「新しいリージョンはペアを持たず」を「新しいリージョンの多くはペアを持たず」に修正
+- [x] ch01:168 — リージョンペアでの計画メンテナンスの順序保証(棚卸し後に追加されたマーカー) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/reliability/regions-paired )公式は計画更新をペア間でずらすよう「努める」(保証ではない)と記載。本文の「配慮があります」は妥当
+- [x] ch01:170 — リージョンペアの提供状況と新規リージョンの冗長方針の最新動向 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/reliability/regions-paired 、 https://learn.microsoft.com/en-us/azure/reliability/regions-list )東日本⇔西日本は対称ペア。新しいリージョンの多くはペアを持たず可用性ゾーンを主とする
+- [x] ch04:114 — 既定の送信アクセス(default outbound access)の廃止時期と推奨移行先 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access ):【事実が変化】一律の廃止ではなく、2026-03-31 より後の API バージョンとポータルで新規作成する VNet のサブネットが既定でプライベート(既定の送信アクセスなし)になる形に変わった。既存 VNet は変更なし。推奨の移行先は NAT Gateway(本文どおり)
+- [x] ch06:73 — Microsoft.Network/virtualNetworks の最新の安定 API バージョン(@2023-09-01 の妥当性) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/templates/microsoft.network/virtualnetworks )@2023-09-01 は現在も有効な安定版。ただし最新の安定版は 2026-05-01。最新版へ上げると新規サブネットが既定でプライベートになる(ch04:114 参照)ため、上げるかは著者判断
+- [x] ch06:141 — デプロイスタック(deployment stacks)機能の GA/プレビュー状況と一括削除の可否 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks 、 https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/arm-deployment-stacks-now-ga/4145469 ):【GA 済み】デプロイスタックは GA(2024 年)。削除時に管理下リソースもまとめて削除できる(actionOnUnmanage)旨を 1 文追記
+- [x] ch06:259 — Azure CLI に Bicep が同梱される条件と最小バージョン → 本文修正(出典: https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/install ):Azure CLI 2.20.0 以降で、必要なコマンド実行時に自動導入される旨を本文に明記
+- [x] ch06:390 — networkSecurityGroups / virtualNetworks の最新安定 API バージョンと securityRules のプロパティ名 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/templates/microsoft.network/networksecuritygroups )@2023-09-01 は有効(最新は 2026-05-01)。securityRules のプロパティ名(priority/direction/access/protocol/sourceAddressPrefix/destinationPortRange ほか)は本文どおり
 
 ---
 
