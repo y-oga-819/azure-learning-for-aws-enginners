@@ -82,9 +82,9 @@
 - [x] appendix-b:40 — 各リージョンのゾーン提供状況(全リージョン 3 ゾーンとは限らない) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview )ゾーンの無いリージョンがあり、ゾーン数も 3 とは限らない(East US 2 は 4)
 
 ### A-6. 手順・挙動(公式手順の確認)
-- [ ] ch01:128 — Azure サインアップ時の既定ディレクトリ自動作成とグローバル管理者付与
-- [ ] ch01:141 — Microsoft アカウントを B2B ゲストとして招待する手順
-- [ ] ch01:146 — unmanaged テナントの発生条件と admin takeover の手順
+- [ ] ch01:128 — Azure サインアップ時の既定ディレクトリ自動作成とグローバル管理者付与 → 未確定:公式Docで確認できたのは「テナントを作成したユーザーはグローバル管理者になる」「サブスクリプションの申込者は所有者(Owner)ロールになる」まで(https://learn.microsoft.com/en-us/entra/fundamentals/faq 、 https://learn.microsoft.com/en-us/entra/fundamentals/create-new-tenant )。個人 Microsoft アカウントでのサインアップ時に既定ディレクトリが自動作成される点を直接述べた公式Docが見つからず(Q&A の回答のみ)。実機サインアップで確認するか、本文を「テナントを作ったユーザーがグローバル管理者になる」に寄せるか要判断
+- [x] ch01:141 — Microsoft アカウントを B2B ゲストとして招待する手順 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/external-id/add-users-administrator 、 https://learn.microsoft.com/en-us/entra/external-id/microsoft-account )個人 Microsoft アカウントは追加設定なしで B2B ゲストとして招待・利用できる
+- [x] ch01:146 — unmanaged テナントの発生条件と admin takeover の手順 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/users/domains-admin-takeover )未検証ドメインのメールでセルフサービス サインアップすると unmanaged ディレクトリに追加される。引き取りは内部/外部の 2 方式(DNS TXT で検証)
 
 ### A-7. 廃止・GA/プレビュー・API バージョン(陳腐化しやすい)
 - [ ] ch01:83 — リージョンペアの最新の位置づけ・非ペアリージョンの扱い
