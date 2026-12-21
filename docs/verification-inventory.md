@@ -41,15 +41,15 @@
 - [x] ch02:231 — 動的グループ(P1)・PIM(P2)のライセンス要件と無料枠での制限 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership 、 https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals )
 
 ### A-2. 課金体系
-- [ ] ch04:439 — Azure Bastion / 仮想マシン / パブリック IP の課金体系(時間課金の有無)
-- [ ] ch05:195 — Log Analytics の課金体系(取り込み従量・保持期間・無料枠の有無)
-- [ ] ch06:239 — VNet / サブネット / NSG の課金有無
-- [ ] appendix-d:18 — 初回クレジットの金額と期間
-- [ ] appendix-d:19 — 12 か月無料の対象サービスと上限
-- [ ] appendix-d:20 — 「常に無料」の対象サービスと上限
-- [ ] appendix-d:39 — VNet / サブネット / NSG の課金有無
-- [ ] appendix-d:40 — Log Analytics の課金(取り込み量・保持期間)
-- [ ] appendix-d:41 — Bastion / 仮想マシン / パブリック IP の各課金体系
+- [x] ch04:439 — Azure Bastion / 仮想マシン / パブリック IP の課金体系(時間課金の有無) → 確認済み(出典: https://azure.microsoft.com/en-us/pricing/details/azure-bastion/ 、 https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing 、 https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-cost-optimization )※マーカーは通し校正(6df13c0)で除去済み。本文の記述を公式Docで確認。Bastion は Basic 以上が時間課金(Developer SKU は無料)、パブリック IP は時間課金
+- [x] ch05:195 — Log Analytics の課金体系(取り込み従量・保持期間・無料枠の有無) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/cost-logs )取り込み量と保持期間で課金(31 日分の保持は取り込み料金に含む)。補足:AzureActivity テーブルは取り込み無料・90 日保持無料
+- [x] ch06:239 — VNet / サブネット / NSG の課金有無 → 確認済み(出典: https://azure.microsoft.com/en-us/pricing/details/virtual-network/ 、 https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-cost-optimization )※マーカーは 6df13c0 で除去済み。VNet は無料と明記。NSG は料金ページに課金項目なし
+- [x] appendix-d:18 — 初回クレジットの金額と期間 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-charges-free-account ):期間終了で自動的に従量課金へ切り替わるのではなく、サブスクリプションが無効化される(継続にはアップグレードが必要)と修正
+- [x] appendix-d:19 — 12 か月無料の対象サービスと上限 → 本文修正(出典: https://azure.microsoft.com/en-us/free/free-account-faq/ ):対象外サービスはクレジット期間中はクレジットから差し引かれる旨を補足
+- [x] appendix-d:20 — 「常に無料」の対象サービスと上限 → 確認済み(出典: https://azure.microsoft.com/en-us/free/free-account-faq/ )
+- [x] appendix-d:39 — VNet / サブネット / NSG の課金有無 → 確認済み(出典: https://azure.microsoft.com/en-us/pricing/details/virtual-network/ )※マーカーは 6df13c0 で除去済み。本文(図D-2)の記述を確認
+- [x] appendix-d:40 — Log Analytics の課金(取り込み量・保持期間) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/cost-logs )※マーカーは 6df13c0 で除去済み
+- [x] appendix-d:41 — Bastion / 仮想マシン / パブリック IP の各課金体系 → 確認済み(出典: https://azure.microsoft.com/en-us/pricing/details/azure-bastion/ 、 https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing )※マーカーは 6df13c0 で除去済み
 
 ### A-3. 保持期間・遅延の既定値
 - [ ] ch05:40 — アクティビティログの既定保持期間
