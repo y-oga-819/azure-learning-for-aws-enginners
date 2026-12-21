@@ -52,9 +52,9 @@
 - [x] appendix-d:41 — Bastion / 仮想マシン / パブリック IP の各課金体系 → 確認済み(出典: https://azure.microsoft.com/en-us/pricing/details/azure-bastion/ 、 https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing )※マーカーは 6df13c0 で除去済み
 
 ### A-3. 保持期間・遅延の既定値
-- [ ] ch05:40 — アクティビティログの既定保持期間
-- [ ] ch05:246 — ワークスペースの既定保持期間と無料枠に収まる保持日数
-- [ ] ch05:300 — アクティビティログが診断設定経由でワークスペースに現れるまでの遅延
+- [x] ch05:40 — アクティビティログの既定保持期間 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log ):「既定の保持は短期間」を「既定の保持は 90 日間に限られ」に具体化
+- [x] ch05:246 — ワークスペースの既定保持期間と無料枠に収まる保持日数 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure )既定 30 日、31 日分は取り込み料金に含まれる(AzureActivity は 90 日無料)。本文は日数を断定していないためマーカーのみ除去
+- [x] ch05:300 — アクティビティログが診断設定経由でワークスペースに現れるまでの遅延 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log ):「数分の遅延」を公式の目安(通常 3〜20 分)に合わせ「通常は数分から 20 分ほど」に修正
 
 ### A-4. サービス・ポリシー・フレームワークの正式名称
 - [ ] ch01:244 — CAF の命名パターンとリソース種別略語の最新版
