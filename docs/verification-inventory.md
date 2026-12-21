@@ -57,20 +57,20 @@
 - [x] ch05:300 — アクティビティログが診断設定経由でワークスペースに現れるまでの遅延 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log ):「数分の遅延」を公式の目安(通常 3〜20 分)に合わせ「通常は数分から 20 分ほど」に修正
 
 ### A-4. サービス・ポリシー・フレームワークの正式名称
-- [ ] ch01:244 — CAF の命名パターンとリソース種別略語の最新版
-- [ ] ch02:138 — Entra Connect の認証方式(PHS/PTA/フェデレーション)の最新名称
-- [ ] ch02:224 — PIM の Eligible/Active の用語と有効化フローの最新仕様
-- [ ] ch03:108 — Azure Landing Zone Accelerator の正式名称と提供形態
-- [ ] ch03:236 — 必須タグの組み込みポリシー定義の正式な表示名と定義 ID
-- [ ] ch05:119 — 診断設定の DeployIfNotExists ポリシーが要求するロールの正確な名称
-- [ ] ch05:294 — 診断設定を強制する組み込みポリシー/イニシアティブの正式名称
-- [ ] ch07:40 — CAF の方法論(methodology)の段階名と最新の構成
-- [ ] ch07:56 — CAF ランディングゾーンの設計領域(design areas)の正式名称・個数・分類
-- [ ] ch07:81 — Azure ランディングゾーン アクセラレータ(ALZ)/サブスクリプション ベンディングの正式名称・提供形態
-- [ ] ch07:178 — Well-Architected Framework の 5 本柱の正式名称と定義
-- [ ] ch07:190 — Well-Architected Framework の各柱の名称の最新表記
-- [ ] appendix-c:30 — CAF のリージョン略号の推奨
-- [ ] appendix-c:54 — CAF のリソース種別略語の最新版(Azure resource abbreviations)
+- [x] ch01:244 — CAF の命名パターンとリソース種別略語の最新版 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming 、 https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations )rg/vnet ほか本書の略語は公式表と一致
+- [x] ch02:138 — Entra Connect の認証方式(PHS/PTA/フェデレーション)の最新名称 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn )パスワード ハッシュ同期/パススルー認証/フェデレーションの 3 方式。同期ツールは Entra Connect Sync または Cloud Sync
+- [x] ch02:224 — PIM の Eligible/Active の用語と有効化フローの最新仕様 → 確認済み(出典: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-activate-role )Eligible/Active・有効化(MFA・理由・任意の承認・期限で自動解除)とも本文どおり
+- [x] ch03:108 — Azure Landing Zone Accelerator の正式名称と提供形態 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/implementation-options ):名称を現行の「Azure Landing Zones IaC Accelerator」に修正(Bicep/Terraform・AVM ベース。別にポータル版 accelerator あり)。整合のため ch07 の同名表記 3 か所も同様に修正
+- [x] ch03:236 — 必須タグの組み込みポリシー定義の正式な表示名と定義 ID → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies )表示名「Require a tag on resources」(ID 871b6d14-10aa-478d-b590-94f262ecfa99)。注意:効果は deny 固定で、B 型 ch03:255/288 の「監査で割り当てる」手順に影響する可能性あり
+- [x] ch05:119 — 診断設定の DeployIfNotExists ポリシーが要求するロールの正確な名称 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/diagnostic-settings-policy )本文はロール名を断定していない。公式は「監視共同作成者(Monitoring Contributor)または Log Analytics 共同作成者(Log Analytics Contributor)」などを例示
+- [x] ch05:294 — 診断設定を強制する組み込みポリシー/イニシアティブの正式名称 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/diagnostic-settings-policy-built-in )カテゴリ グループ(allLogs/audit)ごとの組み込みイニシアティブ、既定効果 DeployIfNotExists、既存リソースは修復タスクが必要。本文は名称を断定していない
+- [x] ch07:40 — CAF の方法論(methodology)の段階名と最新の構成 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/overview ):CAF が再編され「導入」段階が無くなり、基礎(戦略/計画/準備/統制/セキュリティ/管理)+導入シナリオ(移行・AI など)の構成になったため段階名を修正
+- [x] ch07:56 — CAF ランディングゾーンの設計領域(design areas)の正式名称・個数・分類 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-areas ):設計領域は 8 つ。図7-2 の 1 行目を正式名称に合わせ「Azure の課金と Entra テナント/リソースの編成」に修正
+- [x] ch07:81 — Azure ランディングゾーン アクセラレータ(ALZ)/サブスクリプション ベンディングの正式名称・提供形態 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/implementation-options 、 https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/subscription-vending ):ALZ を「Azure Landing Zones IaC Accelerator」に修正。サブスクリプション ベンディングは名称・提供形態(Bicep/Terraform モジュール)とも本文どおり
+- [x] ch07:178 — Well-Architected Framework の 5 本柱の正式名称と定義 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/well-architected/pillars )5 本柱
+- [x] ch07:190 — Well-Architected Framework の各柱の名称の最新表記 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/well-architected/pillars )Reliability/Security/Cost Optimization/Operational Excellence/Performance Efficiency
+- [x] appendix-c:30 — CAF のリージョン略号の推奨 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming ):CAF はリージョン略号を規定していないため、jpe/jpw は本書で決めた値である旨を備考に追記
+- [x] appendix-c:54 — CAF のリソース種別略語の最新版(Azure resource abbreviations) → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations ):mg/rg/vnet/snet/nsg/pip/log/vm は公式と一致。budget と grp は公式表に無いため本書独自の略語である旨を追記
 
 ### A-5. 上限値・仕様
 - [ ] ch01:49 — 管理グループの階層深さ・サブスクリプション数の上限
