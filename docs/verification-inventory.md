@@ -73,13 +73,13 @@
 - [x] appendix-c:54 — CAF のリソース種別略語の最新版(Azure resource abbreviations) → 本文修正(出典: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations ):mg/rg/vnet/snet/nsg/pip/log/vm は公式と一致。budget と grp は公式表に無いため本書独自の略語である旨を追記
 
 ### A-5. 上限値・仕様
-- [ ] ch01:49 — 管理グループの階層深さ・サブスクリプション数の上限
-- [ ] ch01:81 — 東日本リージョンの可用性ゾーン数
-- [ ] ch01:223 — 個人向けアカウントで作成可能なサブスクリプション種別・数の制限
-- [ ] ch04:156 — AzureBastionSubnet の名称固定と最小サイズ(/26)の要件
-- [ ] ch04:231 — サブネットで予約される IP アドレス数(先頭・末尾)の正確な仕様
-- [ ] ch04:256 — AzureBastionSubnet の NSG に必要な受信・送信ルールの一覧
-- [ ] appendix-b:40 — 各リージョンのゾーン提供状況(全リージョン 3 ゾーンとは限らない)
+- [x] ch01:49 — 管理グループの階層深さ・サブスクリプション数の上限 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/governance/management-groups/overview 、 https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-management-groups )上限はルートとサブスクリプションを除き 6 階層、推奨は 3〜4 階層まで(本文どおり)。管理グループあたりのサブスクリプション数の上限は公式に記載なし
+- [x] ch01:81 — 東日本リージョンの可用性ゾーン数 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/reliability/regions-list )東日本は 3 ゾーン
+- [x] ch01:223 — 個人向けアカウントで作成可能なサブスクリプション種別・数の制限 → 確認済み(出典: https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-subscription/create-subscriptions-deploy-resources )MOSP の新規課金アカウントは最大 5 つ、追加作成は利用履歴に基づき個別判断
+- [x] ch04:156 — AzureBastionSubnet の名称固定と最小サイズ(/26)の要件 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/bastion/configuration-settings ):名称固定に加え「/26 以上」の要件を本文に追記(図4 の /26 と整合。Developer SKU はこのサブネット不要)
+- [x] ch04:231 — サブネットで予約される IP アドレス数(先頭・末尾)の正確な仕様 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq ):「先頭・末尾のいくつか」を「先頭 4 つと末尾 1 つ、計 5 つ」に具体化
+- [x] ch04:256 — AzureBastionSubnet の NSG に必要な受信・送信ルールの一覧 → 本文修正(出典: https://learn.microsoft.com/en-us/azure/bastion/bastion-nsg ):公式は受信 4・送信 4 のルールを規定。不足時の影響を「Bastion が動きません」から公式の記述(VM へ接続できない/プラットフォーム更新を受け取れない)に修正
+- [x] appendix-b:40 — 各リージョンのゾーン提供状況(全リージョン 3 ゾーンとは限らない) → 確認済み(出典: https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview )ゾーンの無いリージョンがあり、ゾーン数も 3 とは限らない(East US 2 は 4)
 
 ### A-6. 手順・挙動(公式手順の確認)
 - [ ] ch01:128 — Azure サインアップ時の既定ディレクトリ自動作成とグローバル管理者付与
